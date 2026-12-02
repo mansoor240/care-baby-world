@@ -55,7 +55,7 @@ export default function Header() {
           : "border-transparent bg-cream dark:border-white/5 dark:bg-night-800"
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center gap-3 px-4 py-3">
+      <div className="mx-auto flex w-full max-w-7xl items-center gap-3 px-4 py-3">
         <button
           className="md:hidden -ml-1 p-2 text-ink-900 dark:text-night-50"
           onClick={() => setOpen(!open)}

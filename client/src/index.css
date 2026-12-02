@@ -379,3 +379,9 @@ html.dark .skeleton {
 html.dark .admin-panel {
   --admin-override: 1;
 }
+
+/* Fix mobile horizontal overflow */
+html, body {
+  overflow-x: hidden;
+  max-width: 100vw;
+}
